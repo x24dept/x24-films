@@ -1,0 +1,50 @@
+{
+  "shopName": "X24 DEPT.",
+  "logo": "demo/x24-mark.svg",
+  "brandColors": {
+    "background": "#0A0C0D",
+    "text": "#F7F7F4",
+    "accent": "#BDE5D8"
+  },
+  "location": "Chino Hills, CA",
+  "service": "The Booked Job System",
+  "headline": "From missed call\nto booked job.",
+  "cta": {
+    "text": "Book a demo",
+    "destination": "x24dept.com"
+  },
+  "clips": {
+    "hero": "demo/after.mp4",
+    "detail": "demo/detail.mp4",
+    "before": "demo/before.mp4",
+    "after": "demo/after.mp4"
+  },
+  "labels": {
+    "before": "Factory glass",
+    "after": "Tint installed"
+  },
+  "beats": [
+    {
+      "title": "A missed call.",
+      "caption": "The phone rings while you’re finishing an install.",
+      "marker": "Incoming call"
+    },
+    {
+      "title": "Text back.\nFollow up.",
+      "caption": "An automatic reply opens the conversation.",
+      "marker": "Text-back sent"
+    },
+    {
+      "title": "Fill the bay.",
+      "caption": "Book the install. Follow up for a review.",
+      "marker": "Job booked"
+    },
+    {
+      "caption": "Built for tint, PPF and ceramic coating shops."
+    }
+  ],
+  "sound": {
+    "enabled": true,
+    "volume": 0.7
+  }
+}

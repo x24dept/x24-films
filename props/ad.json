@@ -1,0 +1,48 @@
+{
+  "shopName": "Apex Film Studio",
+  "logo": "",
+  "brandColors": {
+    "background": "#0A0C0D",
+    "text": "#F7F7F4",
+    "accent": "#BDE5D8"
+  },
+  "location": "Chino Hills, CA",
+  "service": "Ceramic window tint",
+  "headline": "Keep it cool.",
+  "cta": {
+    "text": "Book your tint",
+    "destination": "DM “TINT” to book"
+  },
+  "clips": {
+    "hero": "demo/after.mp4",
+    "detail": "demo/detail.mp4",
+    "before": "demo/before.mp4",
+    "after": "demo/after.mp4"
+  },
+  "labels": {
+    "before": "Factory glass",
+    "after": "Tint installed"
+  },
+  "beats": [
+    {
+      "title": "Too exposed?",
+      "caption": "Take a closer look at the side glass.",
+      "marker": "Ceramic tint"
+    },
+    {
+      "title": "Factory glass.",
+      "caption": "Start with the cabin in plain sight."
+    },
+    {
+      "title": "Shade sets in.",
+      "caption": "Ceramic tint gives the glass a darker finish."
+    },
+    {
+      "caption": "Choose a shade with our installers."
+    }
+  ],
+  "sound": {
+    "enabled": true,
+    "volume": 0.7
+  }
+}

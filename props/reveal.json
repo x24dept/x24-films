@@ -1,0 +1,47 @@
+{
+  "shopName": "Apex Film Studio",
+  "logo": "",
+  "brandColors": {
+    "background": "#0A0C0D",
+    "text": "#F7F7F4",
+    "accent": "#DEC69E"
+  },
+  "location": "Chino Hills, CA",
+  "service": "Window tint",
+  "headline": "Your shade.\nYour call.",
+  "cta": {
+    "text": "Find your shade",
+    "destination": "DM “SHADE” to book"
+  },
+  "clips": {
+    "hero": "demo/after.mp4",
+    "detail": "demo/detail.mp4",
+    "before": "demo/before.mp4",
+    "after": "demo/after.mp4"
+  },
+  "labels": {
+    "before": "Factory glass",
+    "after": "Tint installed"
+  },
+  "beats": [
+    {
+      "title": "Factory glass.",
+      "caption": "Watch the driver’s window."
+    },
+    {
+      "title": "Across the glass.",
+      "caption": "Follow the edge to compare the two finishes."
+    },
+    {
+      "title": "Smoke finish.",
+      "caption": "Same angle. Deeper shade."
+    },
+    {
+      "caption": "Ask our team about tint options."
+    }
+  ],
+  "sound": {
+    "enabled": true,
+    "volume": 0.7
+  }
+}
